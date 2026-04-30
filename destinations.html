@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wanderlust Adventures</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <section id="destinations" class="parks-hero">
+      <div class="container">
+        <div class="parks-intro">
+          <h2>Parks</h2>
+          <p>Baguio's most popular tourist attractions</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="parks-list section">
+      <div class="container parks-grid">
+        <aside class="filters-card">
+          <div class="filters-header">
+            <p class="label">Filters</p>
+          </div>
+          <div class="filter-block">
+            <label for="search" class="filter-label">Search</label>
+            <input type="search" id="search" placeholder="Search attractions...">
+          </div>
+          <div class="filter-block">
+            <p class="filter-label">Attraction Type</p>
+            <ul class="filter-list">
+              <li><label><input type="checkbox" checked> Park</label></li>
+              <li><label><input type="checkbox"> Museum</label></li>
+              <li><label><input type="checkbox"> Garden</label></li>
+              <li><label><input type="checkbox"> Landmark</label></li>
+            </ul>
+          </div>
+          <div class="filter-actions">
+            <button class="secondary-btn">Apply Filters</button>
+            <button class="tertiary-btn">Clear All</button>
+          </div>
+        </aside>
+
+        <div class="attraction-column">
+          <p class="list-meta">Showing 16 attractions</p>
+
+          <article class="attraction-card">
+            <div class="image-wrapper">
+              <img src="wright_park.jpg" alt="Wright Park, Baguio">
+              <span class="badge">Park</span>
+            </div>
+            <div class="card-body">
+              <div>
+                <h3>Wright Park</h3>
+                <div class="location">
+                  <span class="location-icon">&#128205;</span>
+                  <span>The Mansion, Romulo Dr, Baguio, Benguet</span>
+                </div>
+                <p>Wright Park is a historic public park located in Baguio, famous for its long pool of pine-lined horseback riding trails known as the �Pool of Pines.� The park is a favorite spot for tourists and locals to enjoy leisurely walks, take photos, and experience the cool mountain air. Wright Park is also well known for its horseback riding activities, where visitors can rent horses guided by local handlers. The surrounding gardens, open spaces, and proximity to attractions like the Mansion House make it a central recreational and cultural spot in Baguio.</p>
+              </div>
+              <div class="card-footer">
+                <span class="price">FREE</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="attraction-card">
+            <div class="image-wrapper">
+              <img src="bell_church.jpg" alt="Bell Church, Baguio">
+              <span class="badge">Landmark</span>
+            </div>
+            <div class="card-body">
+              <div>
+                <h3>Bell Church</h3>
+                <div class="location">
+                  <span class="location-icon">&#128205;</span>
+                  <span>Bell Church Rd, La Trinidad, Benguet</span>
+                </div>
+                <p>Bell Church is a vibrant Chinese-Filipino temple and cultural landmark located near the border of Baguio and Benguet, Philippines. The temple features colorful pagodas, intricately carved dragon arches, large bells, and beautifully landscaped gardens, serving as both a place of worship and a serene tourist attraction. Founded by the Chinese-Filipino community, Bell Church combines Taoist, Buddhist, and Confucian influences in its architecture and symbolism. Visitors can enjoy peaceful strolls along garden paths, take photos of the panoramic mountain views, and experience the rich cultural heritage of northern Luzon in a tranquil and picturesque setting.</p>
+              </div>
+              <div class="card-footer">
+                <span class="price">FREE</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+<script src="shared.js"></script>
+</body>
+</html>
+
+
